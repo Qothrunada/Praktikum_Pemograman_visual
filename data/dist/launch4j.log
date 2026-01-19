@@ -1,0 +1,23 @@
+
+
+Version:	3.50
+CmdLine:	D:\Documents\NetBeansProjects\data\dist\data.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	D:\Documents\NetBeansProjects\data\dist\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.008.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Java\jdk-18.0.1.1
+Substitute:	PATH = C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\SDK\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-18.0.1.1;C:\xampp\php;C:\Users\user\AppData\Local\Programs\Python\Launcher\;C:\Users\user\AppData\Local\Microsoft\WindowsApps;C:\Users\user\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\user\AppData\Roaming\Composer\vendor\bin;C:\msys64\ucrt64\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Java\jdk-18.0.1.1\bin
+JRE paths:	C:\Program Files\Java\jdk-18.0.1.1;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\xampp\php;C:\ProgramData\ComposerSetup\bin;C:\SDK\flutter\bin;C:\Program Files\Git\cmd;C:\Program Files\Java\jdk-18.0.1.1;C:\xampp\php;C:\Users\user\AppData\Local\Programs\Python\Launcher\;C:\Users\user\AppData\Local\Microsoft\WindowsApps;C:\Users\user\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\user\AppData\Roaming\Composer\vendor\bin;C:\msys64\ucrt64\bin;C:\Program Files (x86)\Jar2Exe Wizard\;C:\Program Files\Java\jdk-18.0.1.1\bin
+Check launcher:	C:\Program Files\Java\jdk-18.0.1.1\bin\javaw.exe (OK)
+Warning:	formatJavaVersion() too many parts added.
+Version string: 1.018.000_001 / 64-Bit (OK)
+Main class:	data.FormMahasiswa
+Add classpath:	lib\sqlite-jdbc-3.7.2.jar
+Launcher:	C:\Program Files\Java\jdk-18.0.1.1\bin\javaw.exe
+Launcher args:	-classpath "D:\Documents\NetBeansProjects\data\dist\data.exe;lib\sqlite-jdbc-3.7.2.jar" data.FormMahasiswa
+Args length:	106/32768 chars
+Exit code:	0
